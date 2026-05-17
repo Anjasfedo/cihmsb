@@ -37,3 +37,5 @@ To verify the academic claims, capacity limits, and extraction logic, this repos
 
 Run the master test file from the root directory:
 python run_tests.py
+
+*Developed for academic research purposes. Last updated May 2026.*
